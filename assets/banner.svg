@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Steven Parra León — Computer Engineering Student</title>
+  <desc id="desc">Dark navy developer portfolio banner with cyan and blue accents and a connected-node graphic.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#080f20"/><stop offset=".55" stop-color="#101c32"/><stop offset="1" stop-color="#123656"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#2563eb"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="gridfade" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#0b172a"/><stop offset="1" stop-color="#25658a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#4d8da9" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="330" rx="18"/></clipPath>
+    <radialGradient id="halo"><stop stop-color="#22d3ee" stop-opacity=".2"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="330" fill="url(#bg)"/>
+    <rect x="720" width="480" height="330" fill="url(#grid)"/>
+    <circle cx="975" cy="164" r="210" fill="url(#halo)"/>
+    <path d="M0 325H1200" stroke="url(#accent)" stroke-width="10"/>
+    <path d="M0 38H31L48 55H83 M1118 18H1160L1178 36H1200 M1074 303H1140L1158 285H1200" fill="none" stroke="#2a7395" stroke-width="2"/>
+    <g fill="none" stroke-linejoin="round">
+      <path d="M803 250L864 223L941 254L1045 231L1132 268M803 250L826 136L864 223L917 164L941 254M826 136L885 69L917 164L1004 104L1045 231M885 69L1004 104L1084 52L1116 151L1045 231L1132 268M1004 104L1116 151L1132 268M917 164L1116 151" stroke="#2b78a0" stroke-width="2" opacity=".8"/>
+      <path d="M826 136L917 164L1004 104L1116 151L1045 231L941 254L864 223L917 164" stroke="#22d3ee" stroke-width="2.5" opacity=".85"/>
+      <circle cx="917" cy="164" r="36" stroke="#22d3ee" stroke-opacity=".5" stroke-dasharray="5 6"/>
+      <circle cx="1116" cy="151" r="23" stroke="#60a5fa" stroke-opacity=".5"/>
+    </g>
+    <g fill="#172944" stroke="#60a5fa" stroke-width="2">
+      <circle cx="803" cy="250" r="6"/><circle cx="826" cy="136" r="8"/><circle cx="885" cy="69" r="5"/><circle cx="864" cy="223" r="7"/><circle cx="941" cy="254" r="7"/><circle cx="1004" cy="104" r="8"/><circle cx="1084" cy="52" r="6"/><circle cx="1045" cy="231" r="7"/><circle cx="1132" cy="268" r="6"/>
+    </g>
+    <g fill="#22d3ee"><circle cx="917" cy="164" r="11"/><circle cx="1116" cy="151" r="8"/></g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="62" y="65" fill="#67e8f9" font-size="21" font-weight="600" letter-spacing="2">&lt; HELLO, WORLD /&gt;</text>
+      <text x="59" y="134" fill="#f1f5f9" font-size="61" font-weight="700" letter-spacing="-1.5">Steven Parra León</text>
+      <rect x="62" y="154" width="64" height="5" rx="2.5" fill="url(#accent)"/>
+      <text x="62" y="201" fill="#d6e6fa" font-size="30" font-weight="600">Computer Engineering Student</text>
+      <text x="62" y="246" fill="#93c5fd" font-size="24">Software Development · AI &amp; Data Science · IoT</text>
+      <text x="62" y="290" fill="#b5c8e2" font-size="19" letter-spacing="1">UNIVERSIDAD POLITÉCNICA SALESIANA · ECUADOR</text>
+    </g>
+  </g>
+</svg>
